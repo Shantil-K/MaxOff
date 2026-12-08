@@ -1,0 +1,9 @@
+/* MaxOff: HBO Max blue accents over the OffCore base theme. */
+body { background: #00030c; }
+.rail { background: #050a1c; border-color: #13204a; }
+.navbtn { background: #08112b; border-color: #1a2b5e; }
+.card { background: #040919; border-color: #13204a; }
+.switch.on { background: #0046ff; border-color: #4d7dff; }
+.btn.primary { background: #0035c0; border-color: #2f62ff; }
+.navbtn:focus, .btn:focus, textarea:focus, .switch:focus { box-shadow: 0 0 0 0.18rem #7aa2ff; }
+.spinner { border-top-color: #7aa2ff; }

@@ -1,0 +1,14 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    uses: Shantil-K/OffCore/.github/workflows/service.yml@main
+    permissions:
+      contents: write

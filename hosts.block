@@ -1,0 +1,4 @@
+# Ad / ad-measurement hosts used by webos.play.max.com (HBO Max webOS app).
+# Never add HBO Max / discomax API, CDN or playback hosts here.
+0.0.0.0 img.litix.io
+0.0.0.0 cdn-media.brightline.tv

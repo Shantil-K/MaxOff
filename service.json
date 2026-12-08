@@ -1,0 +1,13 @@
+{
+  "id": "com.maxoff.patcher",
+  "name": "MaxOff",
+  "slug": "maxoff",
+  "version": "0.1.0",
+  "vendor": "maxoff",
+  "description": "HBO Max ad-block patcher (stitched ad breaks, pause & overlay ads)",
+  "repo": "https://github.com/Shantil-K/MaxOff",
+  "iconColor": "#00030c",
+  "hostsLabel": "ad / telemetry",
+  "target": { "name": "HBO Max", "appIds": ["com.wbd.stream"] },
+  "help": "Scope: plays HBO's own ad-free fallback stream (no stitched ad breaks), removes pause and overlay ads, and blocks Google ad and Mux telemetry requests. The ad-free fallback stream is stereo; titles without one keep their ad breaks."
+}
