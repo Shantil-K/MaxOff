@@ -35,10 +35,10 @@ Install the `.ipk` from the [releases](https://github.com/Shantil-K/MaxOff/relea
 
 1. Launch **MaxOff**
 2. Press **Start Service**. It installs the patch and closes HBO Max if it is running.
-3. **Recommended:** enable **Autostart** so the patch is re-applied at every boot and after HBO Max updates.
+3. **Recommended:** enable **Autostart** so the patch is re-applied at every boot. Autostart runs only at boot: after an HBO Max update, reboot the TV or press **Start Service** again.
 4. **Launch HBO Max**: a "MaxOff loaded" toast confirms the patch.
 
-**Stop Service** removes the patch again. If something goes wrong, check the log on the **Details** page.
+**Stop Service** removes the patch again. With **Autostart** on, the patch comes back at the next boot: turn Autostart off too to keep it removed. If something goes wrong, check the log on the **Details** page.
 
 ## Building
 
