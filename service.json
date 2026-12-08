@@ -1,8 +1,8 @@
 {
-  "id": "com.maxoff.patcher",
+  "id": "io.github.shantil-k.maxoff",
   "name": "MaxOff",
   "slug": "maxoff",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "vendor": "maxoff",
   "description": "HBO Max ad-block patcher (stitched ad breaks, pause & overlay ads)",
   "repo": "https://github.com/Shantil-K/MaxOff",
